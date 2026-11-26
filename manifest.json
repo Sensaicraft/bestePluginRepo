@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.2.0",
+        "changelog": "Events: Added Birthday",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.2.0.zip",
+        "checksum": "fce31a1314de4bf464664f3dd2cf607a",
+        "timestamp": "2026-11-26T08:48:03Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.1.0",
         "changelog": "Events: Added Christmas Frames",
         "targetAbi": "12.0.0.0",
