@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.4.0",
+        "changelog": "Events: Added Halloween Event",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.4.0.zip",
+        "checksum": "50e3a91511968be8279f62c33e6a9083",
+        "timestamp": "2026-11-28T19:45:26Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.3.0",
         "changelog": "Events: added more Birthday Features",
         "targetAbi": "12.0.0.0",
