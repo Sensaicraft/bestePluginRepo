@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.5.0",
+        "changelog": "Events: added New Years Event",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.5.0.zip",
+        "checksum": "ba4874fa9a0fb0c73b7fbd916faee605",
+        "timestamp": "2026-12-03T09:31:54Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.4.0",
         "changelog": "Events: Added Halloween Event",
         "targetAbi": "12.0.0.0",
