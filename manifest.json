@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.7.0",
+        "changelog": "Events: reworked voting selection",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.7.0.zip",
+        "checksum": "777bf90903cb96913f6932ada90b7776",
+        "timestamp": "2026-12-03T16:34:47Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.6.0",
         "changelog": "Events: Reworked Award Voting",
         "targetAbi": "12.0.0.0",
