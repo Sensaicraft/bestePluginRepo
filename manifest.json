@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.9.0",
+        "changelog": "Events: expanded Valentines Event",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.9.0.zip",
+        "checksum": "8d16265ff7b22e94f3cfab827991b95d",
+        "timestamp": "2026-12-05T11:29:48Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.8.0",
         "changelog": "Events: added Valentines Event",
         "targetAbi": "12.0.0.0",
