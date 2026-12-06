@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.6.11.0",
+        "changelog": "Events: new Costume System",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.6.11.0.zip",
+        "checksum": "e2f3abf2b88b0357535f89231f80ef07",
+        "timestamp": "2026-12-06T19:48:34Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.10.0",
         "changelog": "Events: reworked Matching",
         "targetAbi": "12.0.0.0",
