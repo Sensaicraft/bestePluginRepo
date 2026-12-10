@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.7.0.0",
+        "changelog": "Clips: Added Renaming",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.7.0.0.zip",
+        "checksum": "f8fb64f97df43c4fa4788293f6c4fccc",
+        "timestamp": "2026-12-10T12:08:30Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.6.11.0",
         "changelog": "Events: new Costume System",
         "targetAbi": "12.0.0.0",
