@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.7.2.0",
+        "changelog": "Improved Performance",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.7.2.0.zip",
+        "checksum": "bbe669b0ff66de86359d816116ecf989",
+        "timestamp": "2026-12-25T20:54:42Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.7.1.0",
         "changelog": "Metadata: Added Filler Marking",
         "targetAbi": "12.0.0.0",
