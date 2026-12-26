@@ -8,6 +8,16 @@
     "category": "General",
     "versions": [
       {
+        "version": "4.7.4.0",
+        "changelog": "Improved Packet effeciency",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/packages/beste-stream-companion_4.7.4.0.zip",
+        "checksum": "5bcf3d7fb1f9b5b6c422a342d6abf065",
+        "timestamp": "2026-12-26T12:03:19Z",
+        "repositoryName": "Beste Stream",
+        "repositoryUrl": "https://raw.githubusercontent.com/Sensaicraft/bestePluginRepo/main/manifest.json"
+      },
+      {
         "version": "4.7.3.0",
         "changelog": "Improved Performance further",
         "targetAbi": "12.0.0.0",
